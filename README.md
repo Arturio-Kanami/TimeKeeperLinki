@@ -1,3 +1,5 @@
+
+
 # 司辰（Time-Keeper）
 
 本项目是一个本地网页版本的极简时间管理工具“司辰（Time-Keeper）”，第一阶段使用 React + Vite + TypeScript + localStorage 实现。
@@ -51,6 +53,12 @@ npm run dev
 
 ```text
 http://127.0.0.1:5173/
+```
+
+启动 Electron 桌面开发环境：
+
+```powershell
+npm run desktop:dev
 ```
 
 构建检查：
